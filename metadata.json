@@ -1,0 +1,6 @@
+{
+  "name": "Aquaflow Plumbing & Maintenance",
+  "description": "Reliable residential and commercial plumbing repairs, installations, leak detection, water heater systems, and preventative maintenance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
